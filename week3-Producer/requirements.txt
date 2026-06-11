@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+azure-servicebus
+python-dotenv
+pydantic
